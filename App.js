@@ -41,7 +41,7 @@ export default function App() {
 
       <View style={styles.pai}>
         <View style={styles.linha}></View>
-        <Text style={{marginHorizontal: 10}}>Tente entrar com:</Text>
+        <Text style={{marginHorizontal: 10}}>Ou entre com</Text>
         <View style={styles.linha}></View>
       </View>
 
